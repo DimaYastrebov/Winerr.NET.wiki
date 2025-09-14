@@ -81,7 +81,8 @@ Winerr.NET.Cli.exe list-styles
 
 ## Examples
 
-**A simple example (Windows 7 Aero):**```bash
+**A simple example (Windows 7 Aero):**
+```bash
 Winerr.NET.Cli.exe generate --style "Win7_Aero" --title "Explorer" --content "This item could not be found." --icon 48 --output "error1.png"
 ```
 
