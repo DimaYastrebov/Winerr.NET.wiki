@@ -1,5 +1,3 @@
-# Available Styles
-
 Here is a complete list of style IDs you can use with the `--style` parameter. Each style defines the appearance of the error window, including frames, buttons, fonts, and their metrics.
 
 | Style ID          | Display Name              | Inherits From |
