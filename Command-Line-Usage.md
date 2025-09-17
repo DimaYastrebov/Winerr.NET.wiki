@@ -1,5 +1,3 @@
-# Command-Line Usage (CLI)
-
 The primary way to interact with **Winerr.NET** is through the `Winerr.NET.Cli` utility. It allows you to generate images using a wide range of parameters for fine-tuning.
 
 ## Main Commands
