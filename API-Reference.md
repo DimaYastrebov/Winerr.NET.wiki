@@ -74,7 +74,8 @@ Generates a single error window image based on the provided configuration.
 | `title` | string | Optional | The text for the window's title bar. |
 | `max_width` | integer | Optional | The maximum width of the content area in pixels. |
 | `is_cross_enabled`| boolean | Optional | The state of the cross button (`true` for active, `false` for inactive). Defaults to `true`. |
-| `button_alignment`| string | Optional | The alignment of the buttons: `"Left"`, `"Center"`, `"Right"`. Defaults to `"Right"`. |
+| `button_alignment`| string | Optional | The alignment of the buttons: `"Left"`, `"Center"`, `"Right"`. If omitted, the default alignment from the style is used. |
+| `sort_buttons` | boolean | Optional | If `true`, buttons are automatically sorted based on the style's predefined order. Defaults to `true`. |
 | `buttons` | array | Optional | An array of button objects. Each object can contain `text` (string), `type` (string: `"Default"`, `"Recommended"`, `"Disabled"`), and `mnemonic` (boolean). |
 
 #### Returns
@@ -192,6 +193,7 @@ Returns a JSON object with the full style details.
       "button_height": 21,
       "button_spacing": 8,
       "button_sort_order": ["Default", "Recommended", "Disabled"],
+      "supported_button_types": ["Default", "Recommended", "Disabled"],
       "buttons_padding_left": 11,
       "buttons_padding_right": 11,
       "line_spacing": 0.0
@@ -331,6 +333,6 @@ Allows fetching any asset by its full resource path. This is used by the URLs re
 | `path` | string | **Required** | The full resource path of the asset. |
 
 ### Health check
-<span style="background-color: #333; color: #61affe; padding: 2px 6px; border-radius: 4px; font-family: monospace;">GET</span> <span style="font-family: monospace;">/health</span>
+<span style="background-color: #333; color: #61affe; padding: 2px 6px; border-radius: 4px; font-family: monospace;">GET</span> <span style="font-family: monospace;">/v1/health</span>
 
 A simple endpoint to check if the server is running. Always returns a `200 OK` status if the server is operational.
